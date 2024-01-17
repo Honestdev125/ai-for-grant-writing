@@ -1,7 +1,6 @@
 # AI for Grant Writing
 A curated list of resources for using AI to develop more competitive grant applications.
 
-## Table of Contents
 - [AI For Grant Writing](#ai-for-grant-writing)
     - [Useful Services](#useful-services)
     - [Prompt Resources](#prompt-resources)
@@ -15,17 +14,17 @@ A curated list of resources for using AI to develop more competitive grant appli
 
 ## Useful Services
 
-|| Checks Spelling and Grammar | Text Generation | Translation | Mock Review | Image Generation | Free Tier |
-|---	|---	|---	|---	|---	|---	|---	|
-| [ChatGPT](https://chat.openai.com)                      | x	| x | x | x | x | x |
-| [Bard](https://bard.google.com/)                        | x	| x | x | x |   | x |
-| [Grok](https://grok.x.ai/)                              | x	| x | x | x |   |   |
-| [Copilot](https://copilot.microsoft.com/)               | x	| x | x | x | x | x |
-| [Grammarly](https://www.grammarly.com/)                 | x	| x |   | x |   | x |
-| [Curie](https://www.aje.com/curie/)                     | x	|   | x |   |   |   |
-| [DeepL](https://www.deepl.com/translator)               | 	|   | x |   |   | x |
-| [Midjourney](https://www.midjourney.com)                | 	|   |   |   | x |   |
-| [Firefly](https://www.adobe.com/products/firefly.html)  | 	|   |   |   | x | x |
+| | Checks Spelling and Grammar | Text Generation | Translation | Mock Review | Image Generation | Free Tier |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| [ChatGPT](https://chat.openai.com)                      | x | x | x | x | x | x |
+| [Bard](https://bard.google.com/)                        | x | x | x | x |   | x |
+| [Grok](https://grok.x.ai/)                              | x | x | x | x |   |   |
+| [Copilot](https://copilot.microsoft.com/)               | x | x | x | x | x | x |
+| [Grammarly](https://www.grammarly.com/)                 | x | x |   | x |   | x |
+| [Curie](https://www.aje.com/curie/)                     | x |   | x |   |   |   |
+| [DeepL](https://www.deepl.com/translator)               |  |   | x |   |   | x |
+| [Midjourney](https://www.midjourney.com)                |  |   |   |   | x |   |
+| [Firefly](https://www.adobe.com/products/firefly.html)  |  |   |   |   | x | x |
 
 ## Prompt Resources
 
@@ -87,4 +86,4 @@ missing and how I can improve.
 
 # Contributing
 
-We encourage and welcome contributions! Please have a look at the [contribution guidelines](CONTRIBUTING.md) first.
+We encourage and welcome contributions! Please have a look at the [contribution guidelines](https://github.com/eseckel/ai-for-grant-writing/blob/main/CONTRIBUTING.md) first.
